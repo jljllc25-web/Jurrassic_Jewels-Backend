@@ -1,0 +1,103 @@
+Summary for app-classes.jar
+Decompiled with CFR 0.152
+
+
+org.jurassic.server.controller.QuickBooksOAuthController
+----------------------------
+
+handleOAuthCallback$suspendImpl(org.jurassic.server.controller.QuickBooksOAuthController java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<java.lang.Object> )
+  Unable to fully structure code
+refreshAccessToken$suspendImpl(org.jurassic.server.controller.QuickBooksOAuthController java.util.Map<java.lang.String, java.lang.String> kotlin.coroutines.Continuation<? super org.springframework.http.ResponseEntity<org.jurassic.server.dto.QuickBooksRefreshResponse>> )
+  Unable to fully structure code
+triggerAutoRefresh$suspendImpl(org.jurassic.server.controller.QuickBooksOAuthController kotlin.coroutines.Continuation<? super org.springframework.http.ResponseEntity<java.util.Map<java.lang.String, java.lang.Object>>> )
+  Unable to fully structure code
+
+
+org.jurassic.server.controller.TestController
+----------------------------
+
+testPaymentToken$suspendImpl(org.jurassic.server.controller.TestController kotlin.coroutines.Continuation<? super org.springframework.http.ResponseEntity<java.util.Map<java.lang.String, java.lang.Object>>> )
+  Unable to fully structure code
+testPayment$suspendImpl(org.jurassic.server.controller.TestController kotlin.coroutines.Continuation<? super org.springframework.http.ResponseEntity<java.util.Map<java.lang.String, java.lang.Object>>> )
+  Unable to fully structure code
+
+
+org.jurassic.server.service.BookingService
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+
+
+org.jurassic.server.service.EnquiryService
+----------------------------
+
+getEnquiriesFiltered(int int java.lang.String java.lang.String )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+org.jurassic.server.service.QuickBooksAccountingService
+----------------------------
+
+verifyAccountExists(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+findIncomeAccountRef(java.lang.String kotlin.coroutines.Continuation<? super org.jurassic.server.dto.QuickBooksReference> )
+  Unable to fully structure code
+  Could not resolve type clashes
+queryCustomerRefByDisplayName(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super org.jurassic.server.dto.QuickBooksReference> )
+  Unable to fully structure code
+  Could not resolve type clashes
+findOrCreateCustomerRef(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super org.jurassic.server.dto.QuickBooksReference> )
+  Unable to fully structure code
+createCustomer$suspendImpl(org.jurassic.server.service.QuickBooksAccountingService java.lang.String org.jurassic.server.dto.QuickBooksCustomerCreate kotlin.coroutines.Continuation<? super org.jurassic.server.dto.QuickBooksCustomerResponse> )
+  Unable to fully structure code
+getOrCreateFishingTripItem$suspendImpl(org.jurassic.server.service.QuickBooksAccountingService java.lang.String kotlin.coroutines.Continuation<? super org.jurassic.server.dto.QuickBooksItemResponse> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getOrCreateDepositItem$suspendImpl(org.jurassic.server.service.QuickBooksAccountingService java.lang.String kotlin.coroutines.Continuation<? super org.jurassic.server.dto.QuickBooksItemResponse> )
+  Unable to fully structure code
+createPartialPaymentInvoice$suspendImpl(org.jurassic.server.service.QuickBooksAccountingService java.lang.String java.lang.String java.lang.String double double java.lang.String java.lang.String java.lang.String org.jurassic.server.dto.QuickBooksAccountingAddress java.lang.String kotlin.coroutines.Continuation<? super org.jurassic.server.dto.QuickBooksInvoiceResponse> )
+  Unable to fully structure code
+createInvoiceWithDepositLines(java.lang.String org.jurassic.server.dto.QuickBooksReference org.jurassic.server.dto.QuickBooksReference org.jurassic.server.dto.QuickBooksReference double double java.lang.String java.lang.String java.lang.String org.jurassic.server.dto.QuickBooksAccountingAddress java.lang.String kotlin.coroutines.Continuation<? super org.jurassic.server.dto.QuickBooksInvoiceResponse> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [13[CASE], 8[SWITCH]], but top level block is 6[TRYBLOCK]
+createPaymentForInvoice(java.lang.String org.jurassic.server.dto.QuickBooksReference java.lang.String double java.lang.String java.lang.String kotlin.coroutines.Continuation<? super org.jurassic.server.dto.QuickBooksPaymentResponse> )
+  Unable to fully structure code
+addDiscountOffsetEqualToTax(java.lang.String java.lang.String java.lang.String double kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+sendInvoice$suspendImpl(org.jurassic.server.service.QuickBooksAccountingService java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.util.Map<?, ?>> )
+  Unable to fully structure code
+downloadInvoicePdf$suspendImpl(org.jurassic.server.service.QuickBooksAccountingService java.lang.String java.lang.String kotlin.coroutines.Continuation<? super byte[]> )
+  Unable to fully structure code
+
+
+org.jurassic.server.service.QuickBooksOAuthService
+----------------------------
+
+exchangeCodeForTokens$suspendImpl(org.jurassic.server.service.QuickBooksOAuthService java.lang.String java.lang.String kotlin.coroutines.Continuation<? super org.jurassic.server.dto.QuickBooksTokenResponse> )
+  Unable to fully structure code
+refreshAccessToken$suspendImpl(org.jurassic.server.service.QuickBooksOAuthService java.lang.String kotlin.coroutines.Continuation<? super org.jurassic.server.dto.QuickBooksTokenResponse> )
+  Unable to fully structure code
+getValidAccessToken$suspendImpl(org.jurassic.server.service.QuickBooksOAuthService java.lang.String kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+
+
+org.jurassic.server.service.QuickBooksService
+----------------------------
+
+createCardToken$suspendImpl(org.jurassic.server.service.QuickBooksService java.lang.String org.jurassic.server.dto.QuickBooksCardTokenRequest kotlin.coroutines.Continuation<? super org.jurassic.server.dto.QuickBooksCardTokenResponse> )
+  Unable to fully structure code
+  Could not resolve type clashes
+createCharge$suspendImpl(org.jurassic.server.service.QuickBooksService java.lang.String org.jurassic.server.dto.QuickBooksChargeRequest kotlin.coroutines.Continuation<? super org.jurassic.server.dto.QuickBooksChargeResult> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getCharge$suspendImpl(org.jurassic.server.service.QuickBooksService java.lang.String java.lang.String kotlin.coroutines.Continuation<? super org.jurassic.server.dto.QuickBooksChargeResult> )
+  Unable to fully structure code
+  Could not resolve type clashes
+voidCharge$suspendImpl(org.jurassic.server.service.QuickBooksService java.lang.String java.lang.String kotlin.coroutines.Continuation<? super org.jurassic.server.dto.QuickBooksOperationResult> )
+  Unable to fully structure code
+  Could not resolve type clashes
+refundCharge$suspendImpl(org.jurassic.server.service.QuickBooksService java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super org.jurassic.server.dto.QuickBooksOperationResult> )
+  Unable to fully structure code
+  Could not resolve type clashes
